@@ -1,19 +1,18 @@
 
 body {
-    background-color: rgb(237, 238, 238);
     margin: 0;
+    background-color: aliceblue;
 }
 
-/* Navigation Bar */
 .Navigation {
-    background-color: rgb(237, 238, 238);
-    border-bottom: 1px solid black;
-
+    margin: 0;
     display: flex;
-    justify-content: space-between;
     align-items: center;
+    justify-content: space-between;
+    position: relative;
 
-    padding: 15px 40px;
+    border-bottom: 1px solid black;
+    background-color: rgb(217, 226, 223);
 }
 
 /* Logo and Portfolio */
@@ -21,6 +20,7 @@ body {
     display: flex;
     align-items: center;
     gap: 10px;
+    padding: 15px;
 }
 
 .BrandContainer img {
@@ -36,20 +36,92 @@ body {
 /* Navigation Links */
 .LinkContainer {
     display: flex;
+    justify-content: center;
     align-items: center;
-    gap: 20px;
+    gap: 40px;
+
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
 }
 
 /* Get in Touch Button */
 #ButtonGetInTouch {
-    padding: 10px 18px;
-    background-color: black;
+    margin-right: 10px;
+    background-color: #082349;
     color: white;
 
-    border: 1px solid black;
+    padding: 10px 20px;
     border-radius: 10px;
 
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
     cursor: pointer;
-    font-weight: 300;
+}
+
+
+.Statusname{
+  
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+
+    padding: 60px 20px;
+
+
+
+}
+
+
+.Statusname img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
     
+}
+
+#subheading{
+   margin-top: 12px;
+   margin-bottom: 0px;
+    
+}
+
+#Heading{
+    
+}
+
+#Discription{
+    margin-top: 0px;
+    max-width: 700px;
+}
+
+#ViewMyWorkButton{
+
+    padding: 10px 30px;
+    background-color: #082349;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 200;
+    border-radius: 30px;
+    cursor: pointer;
+    text-decoration: none;
+    
+}
+
+#DownloadButton{
+
+padding: 10px 30px;
+    background-color: #eeeeee;
+    color: rgb(0, 0, 0);
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 200;
+    border: 2px solid black;
+    border-radius: 30px;
+    cursor: pointer;
+    text-decoration: none;
+
+
 }
