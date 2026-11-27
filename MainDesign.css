@@ -1,3 +1,55 @@
-#body{
+
+body {
+    background-color: rgb(237, 238, 238);
+    margin: 0;
+}
+
+/* Navigation Bar */
+.Navigation {
+    background-color: rgb(237, 238, 238);
+    border-bottom: 1px solid black;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 15px 40px;
+}
+
+/* Logo and Portfolio */
+.BrandContainer {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.BrandContainer img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+#Portfolio {
+    margin: 0;
+}
+
+/* Navigation Links */
+.LinkContainer {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Get in Touch Button */
+#ButtonGetInTouch {
+    padding: 10px 18px;
+    background-color: black;
+    color: white;
+
+    border: 1px solid black;
+    border-radius: 10px;
+
+    cursor: pointer;
+    font-weight: 300;
     
 }
