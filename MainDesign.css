@@ -1,127 +1,123 @@
+body{
 
-body {
-    margin: 0;
+    margin:0;
     background-color: aliceblue;
+
 }
 
-.Navigation {
-    margin: 0;
+.Navigation{
+
+    background-color: rgb(187, 184, 181);
     display: flex;
-    align-items: center;
     justify-content: space-between;
-    position: relative;
-
-    border-bottom: 1px solid black;
-    background-color: rgb(217, 226, 223);
-}
-
-/* Logo and Portfolio */
-.BrandContainer {
-    display: flex;
     align-items: center;
-    gap: 10px;
-    padding: 15px;
+    border-bottom: 2px solid black;
+
 }
 
-.BrandContainer img {
-    width: 40px;
-    height: 40px;
-    object-fit: contain;
-}
+.BrandContainer{
 
-#Portfolio {
-    margin: 0;
-}
-
-/* Navigation Links */
-.LinkContainer {
+    margin: 10px;
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 40px;
+    position: relative;
+    bottom: -2px;
+    
 
-    position: absolute;
-    left: 50%;
-    transform: translateX(-50%);
 }
 
-/* Get in Touch Button */
-#ButtonGetInTouch {
-    margin-right: 10px;
-    background-color: #082349;
-    color: white;
+.BrandContainer img{
+   
+   
+    object-fit: contain;
+   
+}
 
-    padding: 10px 20px;
+#Portfolio{
+
+    position: relative;
+    bottom: 3px;
+
+}
+
+.LinkContainer{
+
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;;
+
+}
+
+#ButtonGetInTouch{
+
+    background-color: black;
+    padding: 10px 10px;
     border-radius: 10px;
+    font-weight: 700;
+    color: white;
+    margin: 20px;
 
-    text-decoration: none;
-    font-size: 14px;
-    font-weight: bold;
-    cursor: pointer;
 }
-
 
 .Statusname{
-  
+
     display: flex;
     flex-direction: column;
+   
+    justify-content: center;
     align-items: center;
-    text-align: center;
 
-    padding: 60px 20px;
+    position: relative;
+    right: 12px;
 
-
+    padding: 60px 30px;
 
 }
 
+.Statusname img{
 
-.Statusname img {
-    width: 200px;
+     width: 200px;
     height: 200px;
     border-radius: 50%;
     object-fit: cover;
-    
 }
 
-#subheading{
-   margin-top: 12px;
-   margin-bottom: 0px;
-    
+#Header{
+    margin: 0;
+    padding: 0;
+    font-size: 40px;
 }
 
-#Heading{
-    
-}
 
 #Discription{
-    margin-top: 0px;
-    max-width: 700px;
+
+    max-width: 500px;
+    align-content: center;
+
+    position: relative;
+    right: -18px;
+
 }
 
 #ViewMyWorkButton{
 
     padding: 10px 30px;
-    background-color: #082349;
+    background-color: black;
     color: white;
-    font-family: Arial, Helvetica, sans-serif;
-    font-weight: 200;
-    border-radius: 30px;
-    cursor: pointer;
-    text-decoration: none;
-    
+    font-weight: 50px;
+    border-radius: 40px;
+
 }
 
 #DownloadButton{
+    
 
-padding: 10px 30px;
-    background-color: #eeeeee;
-    color: rgb(0, 0, 0);
-    font-family: Arial, Helvetica, sans-serif;
-    font-weight: 200;
-    border: 2px solid black;
-    border-radius: 30px;
-    cursor: pointer;
-    text-decoration: none;
-
-
+    padding: 10px 30px;
+    background-color: white;
+    color: black;
+    font-weight: 50px;
+    border-radius: 40px;
 }
