@@ -59,6 +59,7 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
+    text-align: center;
 
 }
 
@@ -120,8 +121,74 @@ body {
 
 .Footer{
 
-    padding: 50px;
    
-    align-items: end;
+   
+   
+
+}
+
+
+.Container{
+
+    padding: 10px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+
+
+}
+
+
+.Box{
+
+
+
+    padding: 50px;
+    background-color: rgb(0, 0, 0);
+
+}
+/*
+    for responsive purposes adjust it from different screens
+*/
+@media(max-width: 600px){
+
+.Navigation{
+
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+.LinkContainer{
+
+    position: relative;
+    right: -12px;
+    
+    gap:20px
+    
+
+
+
+}
+
+.BrandContainer{
+
+    position: relative;
+    left: -9px;
+}
+
+.Footer{
+
+    margin-top: 50px;
+
+
+
+}
+
+
+
+
 
 }
