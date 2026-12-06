@@ -1,6 +1,6 @@
 body {
 
-    margin: 0;
+    margin: auto;
     background-color: aliceblue;
 
 }
@@ -13,6 +13,7 @@ body {
     justify-content: space-between;
     align-items: center;
     border-bottom: 2px solid black;
+    text-decoration: none;
 
 
 }
@@ -38,6 +39,7 @@ body {
 
     display: flex;
     gap: 80px;
+    text-decoration: none;
     text-decoration: none;
 
 }
